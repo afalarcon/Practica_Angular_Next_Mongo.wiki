@@ -10,4 +10,8 @@ Crear Rest API
 Para realizar la conexion revisar la documentación 
 [Nest Documentación Mongo](https://docs.nestjs.com/techniques/mongodb)
 
+- Hoja de atajos 
+[nest-cheatsheet.pdf](https://github.com/user-attachments/files/17494315/nest-cheatsheet.pdf)
+
+
 
