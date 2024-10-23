@@ -6,3 +6,5 @@ Angular es ¿apnostico?
 
 Nest - Es basado en typescript 
 
+Recursos - [Recursos](https://cursos.devtalles.com/pages/mas-talento)
+
